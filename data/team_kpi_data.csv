@@ -1,0 +1,81 @@
+record_id,period,team_member,focus_area,tasks_assigned,tasks_completed,completion_rate_pct,quality_score,on_time_deliveries,on_time_rate_pct,hours_logged,efficiency_index,blockers_count,status
+1,Week-01,Alice Chen,ERP Integration,8,7,87.5,95.4,6,85.7,35,2.0,0,On Track
+2,Week-01,Bob Martinez,Financial Data Warehouse,12,10,83.3,72.2,7,70.0,33,3.03,0,At Risk
+3,Week-01,Carlos Lopez,Invoice Automation,12,10,83.3,86.4,8,80.0,44,2.27,1,At Risk
+4,Week-01,Diana Park,Cash Flow Forecasting,12,11,91.7,91.9,11,100.0,45,2.44,0,On Track
+5,Week-01,Ethan Brooks,Power BI Dashboard,10,7,70.0,66.9,4,57.1,45,1.56,2,At Risk
+6,Week-01,Fiona Walsh,API Integration,11,9,81.8,82.4,8,88.9,42,2.14,1,At Risk
+7,Week-01,George Kim,Compliance Automation,13,11,84.6,81.4,8,72.7,47,2.34,1,At Risk
+8,Week-01,Hannah Reyes,Data Governance Framework,10,8,80.0,95.6,7,87.5,46,1.74,1,At Risk
+9,Week-01,Ivan Torres,Machine Learning Collections,13,9,69.2,59.0,6,66.7,45,2.0,2,Behind
+10,Week-01,Julia Nguyen,Open Source Contribution,14,12,85.7,76.3,8,66.7,37,3.24,1,On Track
+11,Week-02,Alice Chen,ERP Integration,10,9,90.0,87.3,8,88.9,43,2.09,1,On Track
+12,Week-02,Bob Martinez,Financial Data Warehouse,13,10,76.9,80.1,8,80.0,35,2.86,1,At Risk
+13,Week-02,Carlos Lopez,Invoice Automation,11,9,81.8,81.8,8,88.9,44,2.05,0,At Risk
+14,Week-02,Diana Park,Cash Flow Forecasting,14,14,100.0,98.8,12,85.7,46,3.04,0,On Track
+15,Week-02,Ethan Brooks,Power BI Dashboard,11,8,72.7,66.7,5,62.5,42,1.9,2,At Risk
+16,Week-02,Fiona Walsh,API Integration,11,9,81.8,86.5,8,88.9,40,2.25,0,At Risk
+17,Week-02,George Kim,Compliance Automation,9,7,77.8,85.4,6,85.7,44,1.59,1,At Risk
+18,Week-02,Hannah Reyes,Data Governance Framework,11,11,100.0,89.1,11,100.0,35,3.14,1,On Track
+19,Week-02,Ivan Torres,Machine Learning Collections,8,5,62.5,72.6,3,60.0,35,1.43,3,Behind
+20,Week-02,Julia Nguyen,Open Source Contribution,11,9,81.8,78.3,8,88.9,41,2.2,1,At Risk
+21,Week-03,Alice Chen,ERP Integration,14,14,100.0,98.2,13,92.9,34,4.12,1,On Track
+22,Week-03,Bob Martinez,Financial Data Warehouse,10,8,80.0,72.6,6,75.0,40,2.0,0,At Risk
+23,Week-03,Carlos Lopez,Invoice Automation,13,12,92.3,81.7,10,83.3,35,3.43,0,On Track
+24,Week-03,Diana Park,Cash Flow Forecasting,10,10,100.0,99.8,9,90.0,36,2.78,0,On Track
+25,Week-03,Ethan Brooks,Power BI Dashboard,9,6,66.7,70.6,4,66.7,41,1.46,0,Behind
+26,Week-03,Fiona Walsh,API Integration,11,10,90.9,81.3,9,90.0,47,2.13,1,On Track
+27,Week-03,George Kim,Compliance Automation,9,7,77.8,87.3,6,85.7,34,2.06,1,At Risk
+28,Week-03,Hannah Reyes,Data Governance Framework,14,13,92.9,91.5,11,84.6,43,3.02,1,On Track
+29,Week-03,Ivan Torres,Machine Learning Collections,9,7,77.8,66.7,5,71.4,39,1.79,1,At Risk
+30,Week-03,Julia Nguyen,Open Source Contribution,14,12,85.7,83.2,9,75.0,37,3.24,1,On Track
+31,Week-04,Alice Chen,ERP Integration,13,13,100.0,90.2,12,92.3,40,3.25,0,On Track
+32,Week-04,Bob Martinez,Financial Data Warehouse,8,6,75.0,75.7,5,83.3,36,1.67,1,At Risk
+33,Week-04,Carlos Lopez,Invoice Automation,13,10,76.9,86.8,8,80.0,47,2.13,0,At Risk
+34,Week-04,Diana Park,Cash Flow Forecasting,8,8,100.0,95.2,7,87.5,40,2.0,0,On Track
+35,Week-04,Ethan Brooks,Power BI Dashboard,13,9,69.2,76.1,6,66.7,40,2.25,1,Behind
+36,Week-04,Fiona Walsh,API Integration,14,13,92.9,86.7,10,76.9,43,3.02,1,On Track
+37,Week-04,George Kim,Compliance Automation,11,9,81.8,81.5,7,77.8,43,2.09,0,At Risk
+38,Week-04,Hannah Reyes,Data Governance Framework,13,11,84.6,88.8,10,90.9,36,3.06,0,At Risk
+39,Week-04,Ivan Torres,Machine Learning Collections,11,7,63.6,67.5,5,71.4,40,1.75,1,Behind
+40,Week-04,Julia Nguyen,Open Source Contribution,8,7,87.5,79.2,6,85.7,41,1.71,0,On Track
+41,Week-05,Alice Chen,ERP Integration,12,10,83.3,96.7,10,100.0,47,2.13,0,At Risk
+42,Week-05,Bob Martinez,Financial Data Warehouse,11,8,72.7,77.7,6,75.0,47,1.7,0,At Risk
+43,Week-05,Carlos Lopez,Invoice Automation,8,6,75.0,91.8,5,83.3,45,1.33,1,At Risk
+44,Week-05,Diana Park,Cash Flow Forecasting,13,12,92.3,100,12,100.0,41,2.93,1,On Track
+45,Week-05,Ethan Brooks,Power BI Dashboard,10,6,60.0,66.0,4,66.7,44,1.36,0,Behind
+46,Week-05,Fiona Walsh,API Integration,8,7,87.5,81.7,6,85.7,47,1.49,0,On Track
+47,Week-05,George Kim,Compliance Automation,12,9,75.0,76.1,7,77.8,42,2.14,0,At Risk
+48,Week-05,Hannah Reyes,Data Governance Framework,9,8,88.9,89.7,8,100.0,42,1.9,0,On Track
+49,Week-05,Ivan Torres,Machine Learning Collections,8,6,75.0,76.7,4,66.7,42,1.43,2,At Risk
+50,Week-05,Julia Nguyen,Open Source Contribution,9,8,88.9,82.4,6,75.0,37,2.16,1,On Track
+51,Week-06,Alice Chen,ERP Integration,13,11,84.6,89.2,9,81.8,45,2.44,0,At Risk
+52,Week-06,Bob Martinez,Financial Data Warehouse,12,8,66.7,85.0,7,87.5,34,2.35,1,Behind
+53,Week-06,Carlos Lopez,Invoice Automation,9,8,88.9,91.1,7,87.5,47,1.7,0,On Track
+54,Week-06,Diana Park,Cash Flow Forecasting,9,8,88.9,94.1,7,87.5,37,2.16,0,On Track
+55,Week-06,Ethan Brooks,Power BI Dashboard,12,9,75.0,67.2,6,66.7,47,1.91,1,At Risk
+56,Week-06,Fiona Walsh,API Integration,8,7,87.5,91.4,6,85.7,37,1.89,0,On Track
+57,Week-06,George Kim,Compliance Automation,9,8,88.9,84.6,7,87.5,41,1.95,1,On Track
+58,Week-06,Hannah Reyes,Data Governance Framework,14,12,85.7,84.7,11,91.7,46,2.61,1,On Track
+59,Week-06,Ivan Torres,Machine Learning Collections,10,7,70.0,81.3,5,71.4,37,1.89,1,At Risk
+60,Week-06,Julia Nguyen,Open Source Contribution,12,10,83.3,82.9,8,80.0,34,2.94,0,At Risk
+61,Week-07,Alice Chen,ERP Integration,13,13,100.0,97.7,12,92.3,46,2.83,1,On Track
+62,Week-07,Bob Martinez,Financial Data Warehouse,9,7,77.8,77.0,5,71.4,38,1.84,0,At Risk
+63,Week-07,Carlos Lopez,Invoice Automation,9,8,88.9,87.5,7,87.5,38,2.11,1,On Track
+64,Week-07,Diana Park,Cash Flow Forecasting,13,13,100.0,90.2,13,100.0,46,2.83,0,On Track
+65,Week-07,Ethan Brooks,Power BI Dashboard,14,11,78.6,65.5,7,63.6,35,3.14,2,At Risk
+66,Week-07,Fiona Walsh,API Integration,11,10,90.9,92.2,9,90.0,45,2.22,0,On Track
+67,Week-07,George Kim,Compliance Automation,14,11,78.6,84.8,8,72.7,33,3.33,1,At Risk
+68,Week-07,Hannah Reyes,Data Governance Framework,14,12,85.7,96.9,10,83.3,46,2.61,0,On Track
+69,Week-07,Ivan Torres,Machine Learning Collections,13,10,76.9,75.7,7,70.0,46,2.17,0,At Risk
+70,Week-07,Julia Nguyen,Open Source Contribution,10,9,90.0,77.9,7,77.8,43,2.09,1,On Track
+71,Week-08,Alice Chen,ERP Integration,8,8,100.0,97.3,7,87.5,42,1.9,1,On Track
+72,Week-08,Bob Martinez,Financial Data Warehouse,12,8,66.7,77.1,6,75.0,38,2.11,3,Behind
+73,Week-08,Carlos Lopez,Invoice Automation,12,10,83.3,79.6,9,90.0,36,2.78,1,At Risk
+74,Week-08,Diana Park,Cash Flow Forecasting,11,10,90.9,88.0,10,100.0,41,2.44,0,On Track
+75,Week-08,Ethan Brooks,Power BI Dashboard,8,5,62.5,76.3,4,80.0,42,1.19,2,Behind
+76,Week-08,Fiona Walsh,API Integration,8,7,87.5,91.1,6,85.7,37,1.89,1,On Track
+77,Week-08,George Kim,Compliance Automation,13,10,76.9,79.1,7,70.0,39,2.56,1,At Risk
+78,Week-08,Hannah Reyes,Data Governance Framework,9,8,88.9,92.6,7,87.5,41,1.95,0,On Track
+79,Week-08,Ivan Torres,Machine Learning Collections,9,7,77.8,81.5,6,85.7,43,1.63,1,At Risk
+80,Week-08,Julia Nguyen,Open Source Contribution,11,9,81.8,82.5,7,77.8,45,2.0,0,At Risk
